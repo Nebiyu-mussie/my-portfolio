@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nebiyu Mussie | Full Stack Architect</title>
+
+    <!-- Professional Fonts: Outfit (Headings) & Inter (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!-- External CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Particle Background -->
+    <canvas id="canvas-bg"></canvas>
+
+    <!-- Navbar -->
+    <nav>
+      <div class="container nav-inner">
+        <div class="logo">
+          Nebiyu<span>.Dev</span>
+          <div class="status-badge">
+            <div class="pulse-dot"></div>
+            Available
+          </div>
+        </div>
+        <div class="nav-links">
+          <a href="#services">Services</a>
+          <a href="#projects">Work</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="theme-btn" onclick="toggleTheme()">
+          <i class="fas fa-moon"></i>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <span
+            style="
+              color: var(--primary);
+              font-weight: 700;
+              letter-spacing: 1px;
+              margin-bottom: 10px;
+              display: block;
+            "
+            >FULL STACK WEB DEVELOPER</span
+          >
+          <h1>
+            Building <span class="highlight">Scalable</span> & <br />
+            Secure Web Systems.
+          </h1>
+          <p>
+            I help businesses launch high-performance SaaS platforms and custom
+            web applications using the MERN stack. Professional, reliable, and
+            code-perfect.
+          </p>
+          <div class="btn-group">
+            <a href="#contact" class="btn btn-primary">Book Consultation</a>
+            <a href="#projects" class="btn btn-outline">View Portfolio</a>
+          </div>
+        </div>
+
+        <!-- 3D Glass Profile Card -->
+        <div class="profile-stage">
+          <div class="glass-card" id="glassCard">
+            <div
+              style="
+                width: 100%;
+                display: flex;
+                justify-content: space-between;
+                color: var(--text-muted);
+                margin-bottom: 20px;
+              "
+            >
+              <i class="fas fa-code"></i>
+              <i class="fas fa-wifi"></i>
+            </div>
+
+            <div class="profile-img-box">
+              <img
+                src="assets/profile.jpg"
+                alt="Nebiyu Mussie"
+                class="profile-img"
+              />
+            </div>
+
+            <h2 class="profile-name">Nebiyu Mussie</h2>
+            <p class="profile-role">Senior Full Stack Developer</p>
+
+            <div
+              style="
+                width: 50px;
+                height: 2px;
+                background: var(--border);
+                margin: 0 auto 20px;
+              "
+            ></div>
+
+            <div class="tech-badges">
+              <div class="tech-badge"><i class="fab fa-react"></i> React</div>
+              <div class="tech-badge"><i class="fab fa-node-js"></i> Node</div>
+              <div class="tech-badge">
+                <i class="fas fa-database"></i> MongoDB
+              </div>
+              <div class="tech-badge"><i class="fab fa-aws"></i> AWS</div>
+              <div class="tech-badge"><i class="fab fa-js"></i> TypeScript</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section-padding">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">What I Do</span>
+          <h2 class="section-title">Specialized Services</h2>
+        </div>
+        <div class="services-grid">
+          <div class="service-card">
+            <i class="fas fa-laptop-code service-icon"></i>
+            <h3>SaaS Development</h3>
+            <p style="color: var(--text-muted); margin-top: 10px">
+              End-to-end development of subscription-based platforms with Stripe
+              integration and user management.
+            </p>
+          </div>
+          <div class="service-card">
+            <i class="fas fa-server service-icon"></i>
+            <h3>API Architecture</h3>
+            <p style="color: var(--text-muted); margin-top: 10px">
+              Building secure, scalable RESTful and GraphQL APIs optimized for
+              high traffic loads.
+            </p>
+          </div>
+          <div class="service-card">
+            <i class="fas fa-tachometer-alt service-icon"></i>
+            <h3>Performance Tuning</h3>
+            <p style="color: var(--text-muted); margin-top: 10px">
+              Optimizing existing applications for speed, SEO, and database
+              efficiency.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section-padding">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Portfolio</span>
+          <h2 class="section-title">Demandable Projects</h2>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <div class="project-card">
+            <div class="project-img-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                class="project-img"
+              />
+            </div>
+            <div class="project-content">
+              <div class="project-tags">
+                <span class="p-tag">React</span><span class="p-tag">Node</span
+                ><span class="p-tag">OpenAI</span>
+              </div>
+              <h3>AI Content Generator</h3>
+              <p style="color: var(--text-muted); margin-bottom: 20px">
+                A SaaS platform allowing users to generate blog posts via AI.
+                Includes credit system and PDF export.
+              </p>
+              <a
+                href="#"
+                style="
+                  color: var(--primary);
+                  font-weight: 600;
+                  text-decoration: none;
+                "
+                >View Case Study &rarr;</a
+              >
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="project-card">
+            <div class="project-img-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                class="project-img"
+              />
+            </div>
+            <div class="project-content">
+              <div class="project-tags">
+                <span class="p-tag">Next.js</span
+                ><span class="p-tag">PostgreSQL</span
+                ><span class="p-tag">Stripe</span>
+              </div>
+              <h3>Enterprise CRM</h3>
+              <p style="color: var(--text-muted); margin-bottom: 20px">
+                Customer relationship management tool with real-time analytics
+                dashboards and role-based access.
+              </p>
+              <a
+                href="#"
+                style="
+                  color: var(--primary);
+                  font-weight: 600;
+                  text-decoration: none;
+                "
+                >View Case Study &rarr;</a
+              >
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="project-card">
+            <div class="project-img-wrapper">
+              <img
+                src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                class="project-img"
+              />
+            </div>
+            <div class="project-content">
+              <div class="project-tags">
+                <span class="p-tag">React</span><span class="p-tag">Redux</span
+                ><span class="p-tag">AWS</span>
+              </div>
+              <h3>E-Commerce Platform</h3>
+              <p style="color: var(--text-muted); margin-bottom: 20px">
+                Full-featured shopping platform with inventory tracking, admin
+                panel, and secure checkout.
+              </p>
+              <a
+                href="#"
+                style="
+                  color: var(--primary);
+                  font-weight: 600;
+                  text-decoration: none;
+                "
+                >View Case Study &rarr;</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer with Socials -->
+    <footer id="contact">
+      <div class="container">
+        <h2 style="font-size: 2.5rem; margin-bottom: 20px">
+          Let's Build Something Great
+        </h2>
+        <p style="color: var(--text-muted); margin-bottom: 40px">
+          Available for freelance projects and full-time opportunities.
+        </p>
+
+        <!-- Social Media Icons -->
+        <div class="social-links">
+          <a
+            href="https://github.com/Nebiyu-mussie"
+            class="social-btn"
+            title="GitHub"
+            ><i class="fab fa-github"></i
+          ></a>
+          <a
+            href="https://www.linkedin.com/in/nebiyu-mussie-077316343?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+            class="social-btn"
+            title="LinkedIn"
+            ><i class="fab fa-linkedin-in"></i
+          ></a>
+
+          <a
+            href="https://www.instagram.com/neba1_994?igsh=aWc1c2lmcHA2Y3F5"
+            class="social-btn"
+            title="Instagram"
+            ><i class="fab fa-instagram"></i
+          ></a>
+        </div>
+
+        <a href="mailto:nebiyumussie.12@gmail.com" class="btn btn-primary"
+          >nebiyumussie.12@gmail.com</a
+        >
+
+        <p
+          style="margin-top: 40px; color: var(--text-muted); font-size: 0.9rem"
+        >
+          &copy; 2023 Nebiyu Mussie. All rights reserved.
+        </p>
+      </div>
+    </footer>
+
+    <!-- INTELLIGENT CHATBOT -->
+    <div class="chat-toggle" onclick="toggleChat()">
+      <i class="fas fa-comment-dots"></i>
+    </div>
+
+    <div class="chat-box" id="chatBox">
+      <div class="chat-header">
+        <img src="assets/profile.jpg" class="chat-avatar" />
+        <div>
+          <div style="font-weight: 600; font-size: 0.95rem">
+            Nebiyu's Assistant
+          </div>
+          <div style="font-size: 0.75rem; opacity: 0.8">Online now</div>
+        </div>
+      </div>
+      <div class="chat-messages" id="chatMessages">
+        <div class="msg msg-bot">
+          Hello! I'm Nebiyu's virtual assistant. How can I help you today?
+        </div>
+      </div>
+      <div class="chat-input-area">
+        <div class="quick-replies">
+          <button class="chip" onclick="sendMessage('services')">
+            Services?
+          </button>
+          <button class="chip" onclick="sendMessage('tech')">
+            Tech Stack?
+          </button>
+          <button class="chip" onclick="sendMessage('rate')">Rates?</button>
+          <button class="chip" onclick="sendMessage('hire')">Hire Now</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- External Script -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
